@@ -1,0 +1,54 @@
+{
+    "model_name": "Multinomial Naive Bayes",
+    "accuracy": 0.9855,
+    "precision": 0.9833,
+    "recall": 0.9008,
+    "f1_score": 0.9402,
+    "accuracy_pct": 98.55,
+    "precision_pct": 98.33,
+    "recall_pct": 90.08,
+    "f1_pct": 94.02,
+    "confusion_matrix": {
+        "tn": 901,
+        "fp": 2,
+        "fn": 13,
+        "tp": 118
+    },
+    "comparison": {
+        "naive_bayes": {
+            "accuracy": 98.55,
+            "precision": 98.33,
+            "recall": 90.08,
+            "f1": 94.02
+        },
+        "logistic_regression": {
+            "accuracy": 97.78,
+            "precision": 98.21,
+            "recall": 83.97,
+            "f1": 90.53
+        }
+    },
+    "dataset_stats": {
+        "initial_rows": 5572,
+        "clean_rows": 5167,
+        "duplicates_removed": 403,
+        "ham_count": 4516,
+        "spam_count": 653,
+        "ham_pct": 87.37,
+        "spam_pct": 12.63
+    },
+    "sample_messages": {
+        "spam": [
+            "Free entry in 2 a wkly comp to win FA Cup final tkts 21st May 2005. Text FA to 87121 to receive entry question(std txt rate)T&C's apply 08452810075over18's",
+            "FreeMsg Hey there darling it's been 3 week's now and no word back! I'd like some fun you up for it still? Tb ok! XxX std chgs to send, \u00e5\u00a31.50 to rcv",
+            "WINNER!! As a valued network customer you have been selected to receivea \u00e5\u00a3900 prize reward! To claim call 09061701461. Claim code KL341. Valid 12 hours only.",
+            "Had your mobile 11 months or more? U R entitled to Update to the latest colour mobiles with camera for Free! Call The Mobile Update Co FREE on 08002986030"
+        ],
+        "ham": [
+            "Go until jurong point, crazy.. Available only in bugis n great world la e buffet... Cine there got amore wat...",
+            "Ok lar... Joking wif u oni...",
+            "U dun say so early hor... U c already then say...",
+            "Nah I don't think he goes to usf, he lives around here though"
+        ]
+    }
+}
